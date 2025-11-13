@@ -1,8 +1,9 @@
 Source: python-typing-inspection
 Section: python
 Priority: optional
-Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Uploaders:
+Maintainer: Pexip AS <packaging@pexip.com>
+XSBC-Pexip-Original-Maintainer: Debian Python Team <team+python@tracker.debian.org>
+XSBC-Pexip-Original-Uploaders:
  Colin Watson <cjwatson@debian.org>,
 Build-Depends:
  debhelper-compat (= 13),
@@ -19,6 +20,7 @@ Homepage: https://github.com/pydantic/typing-inspection
 Vcs-Browser: https://salsa.debian.org/python-team/packages/python-typing-inspection
 Vcs-Git: https://salsa.debian.org/python-team/packages/python-typing-inspection.git
 X-Style: black
+XS-Pexip-Upstream: http://deb.debian.org/debian/ forky
 
 Package: python3-typing-inspection
 Architecture: all

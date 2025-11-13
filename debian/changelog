@@ -1,3 +1,9 @@
+python-typing-inspection (0.4.2-1+pexip24u1) pexip; urgency=medium
+
+  * Prepare Pexip packaging
+
+ -- Huw Jones <huw@pexip.com>  Thu, 13 Nov 2025 11:42:08 +0000
+
 python-typing-inspection (0.4.2-1) unstable; urgency=medium
 
   * New upstream release.
