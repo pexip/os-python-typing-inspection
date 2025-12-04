@@ -1,3 +1,9 @@
+python-typing-inspection (0.4.2-1+pexip24u1+pexip25u1) pexip-trixie; urgency=medium
+
+  * Trixie build for product distribution
+
+ -- Mark Hymers <mark.hymers@pexip.com>  Thu, 04 Dec 2025 13:57:29 +0000
+
 python-typing-inspection (0.4.2-1+pexip24u1) pexip; urgency=medium
 
   * Prepare Pexip packaging
