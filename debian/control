@@ -1,6 +1,5 @@
 Source: python-typing-inspection
 Section: python
-Priority: optional
 Maintainer: Pexip AS <packaging@pexip.com>
 XSBC-Pexip-Original-Maintainer: Debian Python Team <team+python@tracker.debian.org>
 XSBC-Pexip-Original-Uploaders:
@@ -13,8 +12,7 @@ Build-Depends:
  python3-hatchling,
  python3-pytest <!nocheck>,
  python3-typing-extensions (>= 4.12.0),
-Standards-Version: 4.7.2
-Rules-Requires-Root: no
+Standards-Version: 4.7.4
 Testsuite: autopkgtest-pkg-pybuild
 Homepage: https://github.com/pydantic/typing-inspection
 Vcs-Browser: https://salsa.debian.org/python-team/packages/python-typing-inspection

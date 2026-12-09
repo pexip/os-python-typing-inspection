@@ -1,3 +1,25 @@
+python-typing-inspection (0.4.5-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Mon, 09 Nov 2026 10:03:39 +0000
+
+python-typing-inspection (0.4.4-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 14 Aug 2026 15:41:39 +0100
+
+python-typing-inspection (0.4.2-2) unstable; urgency=medium
+
+  * Team Upload
+  * Rewrite d/watch in v5 format
+  * Drop "Rules-Requires-Root: no": it is the default now
+  * Bump Standards-Version to 4.7.4, drop Priority: tag
+  * Set upstream metadata fields: Documentation.
+
+ -- Alexandre Detiste <tchet@debian.org>  Sat, 08 Aug 2026 10:57:27 +0200
+
 python-typing-inspection (0.4.2-1+pexip25u2) pexip-trixie; urgency=medium
 
   * Fix version number
